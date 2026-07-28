@@ -17,6 +17,7 @@ app.use('/api/services', require('./routes/services'));
 app.use('/api/routen', require('./routes/routen'));
 app.use('/api/shuttles', require('./routes/shuttles'));
 app.use('/api/dashboard', require('./routes/dashboard'));
+app.use('/api/live-zuege', require('./routes/liveZuege'));
 
 app.get('/api/health', (req, res) => res.json({ status: 'OK', message: 'TMS Backend läuft' }));
 

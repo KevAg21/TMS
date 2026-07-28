@@ -14,6 +14,7 @@ import Routen from './pages/Routen';
 import Shuttles from './pages/Shuttles';
 import Intermodal from './pages/Intermodal';
 import Planboard from './pages/Planboard';
+import LiveZuege from './pages/LiveZuege';
 
 function PrivateRoute({ children }) {
   const { user, loading } = useAuth();
@@ -42,6 +43,7 @@ function AppRoutes() {
         <Route path="planboard" element={<Planboard />} />
         <Route path="servicekatalog" element={<Servicekatalog />} />
         <Route path="routen" element={<Routen />} />
+        <Route path="live-zuege" element={<LiveZuege />} />
         <Route path="shuttles" element={<Shuttles />} />
         <Route path="intermodal" element={<Intermodal />} />
       </Route>

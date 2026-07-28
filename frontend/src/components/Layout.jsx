@@ -22,6 +22,7 @@ const NAV = [
   { to: '/servicekatalog', icon: 'bi-list-check', label: 'Servicekatalog' },
   { section: 'Logistik' },
   { to: '/routen', icon: 'bi-map', label: 'Routenvisualisierung' },
+  { to: '/live-zuege', icon: 'bi-broadcast-pin', label: 'Cargo Rail Monitor' },
   { to: '/shuttles', icon: 'bi-arrow-repeat', label: 'Shuttle-Züge' },
   { to: '/intermodal', icon: 'bi-diagram-3', label: 'Intermodaler Transport' },
 ];
@@ -44,6 +45,7 @@ export default function Layout() {
     if (path === '/vertraege') return { title: 'Verträge', sub: 'Vertragsmanagement' };
     if (path === '/servicekatalog') return { title: 'Servicekatalog', sub: 'Leistungen & Preise' };
     if (path === '/routen') return { title: 'Routenvisualisierung', sub: 'Strecken & Verbindungen' };
+    if (path === '/live-zuege') return { title: 'Cargo Rail Monitor', sub: 'Frachtzüge, Route, Status & Telemetrie' };
     if (path === '/shuttles') return { title: 'Shuttle-Züge', sub: 'Regelmäßige Schienenverbindungen' };
     if (path === '/intermodal') return { title: 'Intermodaler Transport', sub: 'Kombinierte Verkehrsträger' };
     return { title: 'TMS', sub: '' };
